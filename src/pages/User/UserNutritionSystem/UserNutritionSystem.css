@@ -1,0 +1,16 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #d6d6d6;
+    --grey-color: #5d5d5d;
+}
+
+.user-nutrition-system.section {
+    padding: clamp(75px, 10vw, 100px) 0;
+    background-color: var(--light-color);
+}
+.user-nutrition-system .section-content {
+    gap: clamp(37.5px,5vw,50px);
+}

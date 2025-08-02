@@ -1,0 +1,78 @@
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(18px, 2.4vw, 24px);
+}
+
+.contact-form .field {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(6px, 0.8vw, 8px);
+}
+
+.contact-form .field.whole-space {
+    grid-column: span 3;
+}
+
+.contact-form .field label {
+    font-size: clamp(14px, 1.6vw, 16px);
+    text-transform: capitalize;
+    color: var(--grey-color);
+}
+
+.contact-form .field input,
+.contact-form .field select,
+.contact-form .field textarea {
+    width: 100%;
+    font-size: clamp(13px, 1.5vw, 15px);
+    border: 1px solid var(--grey-color);
+    padding: 12px;
+    border-radius: 4px;
+}
+
+.contact-form .field textarea {
+    height: 150px;
+    resize: none;
+}
+
+.contact-form .field input,
+.contact-form .field select {
+    height: 50px;
+}
+
+.contact-form .field .error {
+    font-size: 15px;
+    text-transform: center;
+    color: red;
+}
+
+.contact-form .btn {
+    background-color: var(--primary-color);
+    width: clamp(135px, 18vw, 180px);
+    height: 50px;
+    font-size: clamp(14px, 1.6vw, 16px);
+    text-transform: capitalize;
+    color: var(--white-color);
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+
+.contact-form .btn:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+@media (max-width:768px) {
+    .contact-form {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 24px;
+    }
+
+    .contact-form .field.whole-space {
+        grid-column: span 1;
+    }
+
+    
+
+}

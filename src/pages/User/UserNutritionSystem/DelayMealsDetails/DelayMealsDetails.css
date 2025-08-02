@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #d6d6d6;
+    --grey-color: #5d5d5d;
+}
+
+.today-meals-details {
+    background-color: var(--light-color);
+}
+.today-meals-details
+.section-content{
+    gap: 10px;
+}
+.meals {
+    margin: clamp(18px,2.4px,24px) 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.meals .meals-properties-wrapper {
+    overflow: auto;
+    padding:5px 2px;
+}
+
+.meals .meals-properties-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.meals .meals-properties-wrapper .items {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    min-width: 700px;
+}
+
+.meals .meals-properties-wrapper .item {
+    padding: clamp(6px, 0.8vw, 8px) clamp(18px, 2.4vw, 24px);
+    box-shadow: 1px 1px 5px rgb(0, 0, 0, 0.4);
+    border-radius: 8px;
+}
+.meals .meals-properties-wrapper .item.scale {
+    animation: sacle 3s infinite;
+}
+
+.meals .meals-properties-wrapper .item h1 {
+    font-size: clamp(12px, 1.6vw, 16px);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.meals .meals-properties-wrapper .item p {
+    font-size: clamp(10.5px, 1.4vw, 14px);
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.meals .table .btn {
+    font-size: clamp(27px, 3.2vw, 32px);
+}
+
+ .table .btn {
+
+    font-size: 18px;
+    transition: 0.5s;
+}
+.meals .table  {
+min-width: 800px;
+}
+
+.table .btn:hover {
+    scale: 1.3;
+}
+
+.table .btn.success {
+    color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.table .btn.danger {
+    color: var(--danger-color);
+    border-color: var(--danger-color);
+
+}
+
+.table-wrapper::-webkit-scrollbar {
+    display: none;
+}
+.today-meals-details .add-meal-btn{
+    background-color: var(--primary-color);
+    width: clamp(150px,20vw,200px);
+    height:  clamp(37.5px,5vw,50px);
+    font-size:  clamp(12px,1.6vw,16px);
+    color: var(--white-color);
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    transition: 0.5s ease;
+    border: 1px solid var(--primary-color);
+}
+.today-meals-details .add-meal-btn:hover{
+  background-color: transparent;
+  color: var(--primary-color);
+}

@@ -1,0 +1,102 @@
+.edit-exercise-details {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0, 0.8);
+    z-index: 1000;
+}
+
+.edit-exercise-details .close-btn {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white-color);
+}
+
+.edit-exercise-details-box {
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    background-color: var(--white-color);
+}
+
+.edit-exercise-details-box .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.edit-exercise-details-box .header h3 {
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--primary-color);
+}
+
+.edit-exercise-details-box .header .header-btn {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    font-size: 20px;
+    color: var(--black-color);
+    transition: 0.3s;
+}
+
+.edit-exercise-details-box .header .header-btn:hover {
+    color: var(--primary-color);
+}
+
+.edit-exercise-details-form {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+}
+
+.edit-exercise-details-form .field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.edit-exercise-details-form .field label{
+    font-size: 15px;
+    text-transform: capitalize;
+    color: var(--grey-color);
+}
+.edit-exercise-details-form .field input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 14px;
+}
+.edit-exercise-details-form .field .error{
+ font-size: 14px;
+ text-transform: capitalize;   
+ color: red;
+}
+.edit-exercise-details-form button {
+    width: 100%;
+    height: 50px;
+    font-size: 14px;
+    text-transform: capitalize;
+    color: var(--white-color);
+    border: 1px solid var(--primary-color);
+    background-color: var(--primary-color);
+    transition: 0.3s;
+}
+.edit-exercise-details-form button:hover{
+    background-color: transparent;
+    color: var(--primary-color);
+}

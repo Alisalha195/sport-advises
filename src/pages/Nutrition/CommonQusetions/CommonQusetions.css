@@ -1,0 +1,15 @@
+.common-qusetions{
+    padding: clamp(37.5px,5vw,50px) 0;
+}
+
+.common-qusetions-container{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+ }
+ .common-qusetions-content{
+   display: flex;
+   flex-direction: column;
+   gap: clamp(27px,3.6vw,36px) ;
+ }

@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.plan-details {
+    padding: clamp(37.5px, 5vw, 50px) 0;
+}
+
+.plan-details-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.plan-details-content .content-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.plan-details-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(27px, 3.6vw, 36px);
+}
+.plan-details-content .content-header{
+    justify-content: end;
+}
+
+.plan-details-content .content-header .btn {
+    padding: clamp(9px, 1.2vw, 12px) clamp(30px, 4vw, 40px);
+    font-size: clamp(12px, 1.6vw, 16px);
+    text-transform: capitalize;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border-radius: clamp(18px, 2.4vw, 24px);
+    border: 1px solid var(--primary-color);
+    transition: 0.4s ease;
+}
+
+.plan-details-content .content-header .btn:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+.plan-details-content .details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.plan-details-content .details .detail {
+    display: flex;
+    flex-direction: column;
+    gap:clamp(2px,0.4vw,4px);
+}
+
+.plan-details-content .details .detail h1:nth-child(1) {
+    font-size: clamp(13.5px, 1.8vw, 18px);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.plan-details-content .details .detail h1:nth-child(2) {
+    margin-left: 5px;
+    font-size: clamp(12px, 1.6vw, 16px);
+    font-weight: 500;
+    text-transform: capitalize;
+    color: var(--grey-color);
+}
+
+
+.plan-details-content .plan-table {
+    overflow-x: auto;
+}
+
+.plan-details-content .plan-table table {
+    min-width: 800px;
+    width: 80%;
+}
+
+.plan-details-content .plan-table th,
+.plan-details-content .plan-table td {
+    border: 1px solid;
+    text-align: left;
+    text-transform: capitalize;
+    padding: clamp(9px,1.2vw,12px);
+    justify-self: start;
+}
+
+.plan-details-content .plan-table th {
+    font-size: clamp(13.5px, 1.8vw, 18px);
+    font-weight: 600;
+}
+
+.plan-details-content .plan-table td {
+    font-size: clamp(12px, 1.6vw, 16px);
+    text-transform: capitalize;
+    vertical-align: text-top;
+}

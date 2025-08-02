@@ -1,0 +1,60 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.section-header .btn {
+    padding: clamp(9px,1.2vw,12px)  clamp(24px,3.2vw,32px);
+    font-size: clamp(13px,1.6vw,16px);
+    text-transform: capitalize;
+    border: 1px solid var(--primary-color);
+    border-radius: 24px;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    transition: 0.3s ease;
+}
+.section-header .btn:hover{
+   background-color: transparent;
+   color: var(--primary-color);
+}
+
+.nutrition-source-wrapper{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    gap: clamp(24px,3.2vw,32px);
+    overflow: auto;
+}
+.nutrition-source-wrapper .category{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    cursor: pointer;
+ }
+ .nutrition-source-wrapper .category .image{
+    width: clamp(150px,20vw,200px);
+    height: clamp(150px,20vw,200px);
+    border-radius: 50%;
+    border: 1px solid;
+    transition: 0.3s ease;
+  }
+  .nutrition-source-wrapper .category:hover .image{
+    padding:  clamp(4px,0.6vw,6px);
+    border: clamp(4px,0.6vw,6px) dashed var(--primary-color);
+ }
+ .nutrition-source-wrapper .category h1{
+    font-size: clamp(13.5px,1.8vw,18px);
+    font-weight: 500;
+    text-transform: capitalize;
+    max-width: clamp(150px,20vw,200px);
+    transition: 0.3s ease;
+  }
+  .nutrition-source-wrapper .category:hover h1{
+  color: var(--primary-color);
+ }

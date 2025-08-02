@@ -1,0 +1,64 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #a9a7a7;
+    --grey-color: #565353;
+}
+
+.contact-us .section-content {
+    gap: clamp(37.5px, 5vw, 50px);
+}
+
+
+
+
+/*.sport-contact-wrapper{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+.sport-contact-items,
+.social-icons{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(13.5px,1.8vw,18px);
+}
+.sport-contact-items .item{
+   display: flex;
+   align-items: center;
+   gap: clamp(6px,0.8vw,8px);
+ }
+ .sport-contact-items .item .icon,
+ .social-icons .icon
+ {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(37.5px,5vw,50px);
+     height: clamp(37.5px,5vw,50px);
+     font-size: clamp(16px,2.2vw,22px);
+     border: 1px solid;
+  }
+  .sport-contact-items .item h3{
+    font-size: clamp(13.5px,1.8vw,18px);
+    font-weight: 500;
+    text-transform: capitalize;
+  }
+  .sport-contact-items .item p{
+    font-size: clamp(11.25px,1.5vw,15px);
+    font-weight: 400;
+    text-transform: capitalize;
+    color: var(--grey-color);
+  }*/
+
+
+
+@media (max-width:800px) {
+    .contact-us .header .header-content {
+        min-width: 850px;
+    }
+}
+

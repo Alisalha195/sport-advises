@@ -1,0 +1,136 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f8f7f7;
+    --grey-color: #5d5d5d;
+}
+
+.nutrition-calculation {
+    padding: clamp(37.5px, 5vw, 50px) 0;
+}
+
+.nutrition-calculation-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.nutrition-calculation-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(30px, 4vw, 40px);
+}
+
+.calculation-box {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(15px, 2vw, 20px);
+}
+.calculation-box-header{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-items: center;
+    gap: clamp(18px, 2.4vw, 24px);
+}
+.calculation-box-header .item{
+    padding:clamp(9px, 1.2vw, 12px) clamp(18px, 2.4vw, 24px);
+    background-color: #f8f7f7;
+    border-radius: 6px;
+}
+.calculation-box-header h1 {
+    font-size:  clamp(14px, 1.8vw, 18px);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.calculation-box-header p {
+    font-size:  clamp(12px, 1.6vw, 16px);
+    color: var(--grey-color);
+}
+
+.calculation-box form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: clamp(15px, 2vw, 20px);
+    padding: 24px;
+    box-shadow: 1px 1px 10px rgb(0, 0, 0,0.2);
+}
+
+.calculation-box form .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.calculation-box form .field label{
+   font-size: 15px;
+   text-transform: capitalize;
+   color: var(--grey-color);
+}
+.calculation-box form .field input,
+.calculation-box form .field select {
+    width: 100%;
+    height:clamp(37.5px, 5vw, 50px);
+    padding: 0 clamp(9px, 1.2vw, 12px);
+    font-size: clamp(13px, 1.5vw, 15px);
+    background-color: #f8f7f7;
+
+}
+.calculation-box form .field input:focus,
+.calculation-box form .field select:focus {
+    border:1px solid var(--primary-color);
+}
+.calculation-box form .field select option{
+    text-transform: capitalize;
+} 
+.calculation-box form .field .error{
+    font-size: 14px;
+    text-transform: capitalize;
+   color: red;
+} 
+.calculation-box form .btns{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.calculation-box form .btn{
+    color: var(--white-color);
+    border: 1px solid var(--primary-color);
+background-color: var(--primary-color);
+width:clamp(135px,18vw,180px);
+height:clamp(37.5px, 5vw, 50px);
+font-size:clamp(14px, 1.6vw, 16px);
+transition: 0.3s;
+} 
+.calculation-box form .btn:hover{
+    color: var(--primary-color);
+    background-color: transparent;
+
+} 
+
+
+@media (max-width:993px) {
+    .calculation-box form {
+        grid-template-columns: repeat(2,1fr);
+    }
+    
+}
+@media (max-width:768px) {
+    .calculation-box-header{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width:428px) {
+    .calculation-box-header{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+@media (max-width:567px) {
+    .calculation-box form {
+        grid-template-columns: repeat(1,1fr);
+    }
+}

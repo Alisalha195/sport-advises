@@ -1,0 +1,65 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --danger-color: #ff1900;
+    --success-color: #128505;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #d6d6d6;
+    --grey-color: #5d5d5d;
+}
+.exercises-weights-statistic-table{
+    width: 100%;
+    overflow: auto;
+}
+.exercises-weights-statistic-table{
+    width: 100%;
+    overflow: auto;
+}
+.exercises-weights-statistic-table .table{
+    width: 100%;
+    min-width: 700px;
+}
+.exercises-weights-statistic-table .table th{
+    font-size: clamp(12.75px,1.6vw,17px);
+    font-weight: 600;
+ }
+ .exercises-weights-statistic-table .table th.th-20{
+    width: 20%;
+ }
+ .exercises-weights-statistic-table .table td{
+    font-size:  clamp(11px,1.4vw,14px);
+    font-weight: 400;
+ }
+.exercises-weights-statistic-table .table th,
+.exercises-weights-statistic-table .table td{
+    padding: clamp(13.5px,1.6vw,16px)   clamp(9px,1.2vw,12px);
+    text-align: left;
+    vertical-align: top;
+    text-transform: capitalize;
+    border: 1px solid;
+ }
+
+ .exercises-weights-statistic-table .table td .progress{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .exercises-weights-statistic-table .table td .bar{
+    width: 100%;
+    height:  clamp(7.5px,1vw,10px);
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    background-color: var(--white-color);
+    position: relative;
+  }
+
+  .exercises-weights-statistic-table .table td .bar .progress-bar{
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    background-color: var(--primary-color);
+  }

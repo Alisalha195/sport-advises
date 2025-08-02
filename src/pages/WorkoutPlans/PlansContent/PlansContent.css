@@ -1,0 +1,86 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.plans {
+    padding: clamp(37.5px, 5vw, 50vw) 0;
+}
+
+.plans-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.plans-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(24px, 3.2vw, 32px);
+}
+
+.plans-content .introduction {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.6;
+    font-size: clamp(12px, 1.6vw, 16px);
+    color: var(--grey-color);
+}
+
+
+.plans-filter {
+    max-width: 500px;
+    width: 90%;
+}
+
+.plans-filter .fiter-field {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(6px, 0.8vw, 8px);
+    width: clamp(225px, 30vw, 300px);
+}
+
+.plans-filter .fiter-field label {
+    font-size: clamp(11px, 1.5vw, 15px);
+    text-transform: capitalize;
+    color: var(--grey-color);
+}
+
+.plans-filter .fiter-field input,
+.plans-filter .fiter-field select {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #DDD;
+    border-radius: 6px;
+    padding: 0 12px;
+}
+
+.training-plans-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(24px, 3.2vw, 32px);
+}
+
+@media (max-width:993px) {
+    .training-plans-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width:768px) {
+    .plans-filter .fiter-field {
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    .training-plans-wrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

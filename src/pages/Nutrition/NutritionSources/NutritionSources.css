@@ -1,0 +1,96 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.nutrition-sources {
+    padding: clamp(37.5px, 5vw, 50px) 0;
+}
+
+.nutrition-sources-container {
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 20px;
+    margin: auto;
+}
+
+.nutrition-sources-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(27px, 3.6vw, 36px);
+}
+
+.sources-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: clamp(27px, 3.6vw, 36px);
+}
+
+.sources-wrapper .source {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    padding: 24px;
+    box-shadow: 1px 1px 10px rgb(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+.sources-wrapper .source .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(105px, 15vw, 140px);
+    height: clamp(105px, 15vw, 140px);
+    font-size: 55px;
+    border: 3px solid var(--primary-color);
+    border-radius: 50%;
+    color: var(--primary-color);
+    background-color: var(--white-color);
+    transition: 0.3s;
+    z-index: 1;
+}
+
+.sources-wrapper .source .details {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 6px;
+}
+
+.sources-wrapper .source:hover {
+    scale: 1.05;
+}
+
+.sources-wrapper .source h1 {
+    font-size: clamp(18px, 2.4vw, 21px);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.sources-wrapper .source p {
+    font-size: clamp(13px, 1.6vw, 16px);
+    text-transform: capitalize;
+    color: var(--grey-color);
+}
+
+.sources-wrapper .source .btn{
+    margin-top: 12px;
+    padding: clamp(9px,1.2vw,12px) clamp(24px,3.2vw,32px);
+    font-size: clamp(12px,1.4vw,14px);
+    text-transform: capitalize;
+    color: var(--white-color);
+    border: 1px solid var(--primary-color);
+    border-radius: clamp(18px,2.4vw,24px);
+    background-color: var(--primary-color);
+    transition: 0.3s;
+}
+.sources-wrapper .source .btn:hover{
+    background-color: transparent;
+    color: var(--primary-color);
+}

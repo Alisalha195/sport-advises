@@ -1,0 +1,117 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #d6d6d6;
+    --grey-color: #5d5d5d;
+}
+
+.delay-statics .section-content{
+   gap: clamp(27px,3.6vw,36px);
+}
+
+.delay-statics-wrapper {
+    overflow-x: auto;
+    padding: 10px;
+}
+
+.delay-statics-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.delay-statics-items {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: clamp(15px, 2vw, 20px);
+    min-width: 1200px;
+}
+
+.delay-statics-items .item {
+    transition: 0.3s;
+}
+
+.delay-statics-items .item .details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(9px, 1.2vw, 12px);
+    padding: clamp(45px, 5.5vw, 55px) clamp(13.5px, 1.8vw, 18px) clamp(13.5px, 1.8vw, 18px) clamp(13.5px, 1.8vw, 18px);
+    margin-top: clamp(-37.5px, 5vw, -50px);
+    box-shadow: 1px 1px 10px rgb(0, 0, 0, 0.4);
+    border-radius: clamp(12px, 1.6vw, 16px);
+    transition: 0.3s;
+}
+
+.delay-statics-items .item:hover {
+    scale: 1.05;
+}
+
+.delay-statics-items .item .icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(75px, 10vw, 100px);
+    height: clamp(75px, 10vw, 100px);
+    border: 3px solid var(--primary-color);
+    border-radius: 50%;
+    background-color: var(--light-color);
+    font-size: clamp(27px, 3.6vw, 36px);
+    color: var(--primary-color);
+    margin: auto;
+    animation: icon-scale 3s infinite;
+}
+
+.delay-statics-items .item .name {
+    font-size: clamp(15px, 2vw, 20px);
+    font-weight: 500;
+    text-transform: capitalize;
+    line-height: 1;
+    text-shadow: 1px 1px 1px rgb(0, 0, 0, 0.1);
+}
+
+.delay-statics-items .item .value {
+    font-size: clamp(12px, 1.6vw, 16px);
+    font-weight: 400;
+    text-transform: capitalize;
+    text-shadow: 1px 1px 1px rgb(0, 0, 0, 0.1);
+}
+
+.delay-statics-items .item .value span {
+    font-size: clamp(12px, 1.6vw, 16px);
+    opacity: 0.8;
+}
+
+.delay-statics-items .item .progress {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: clamp(4px, 0.6vw, 6px);
+}
+
+.delay-statics-items .item .progress-value {
+    font-size: clamp(12px, 1vw, 16px);
+    opacity: 0.8;
+}
+
+.delay-statics-items .item .progress .total-bar {
+    width: 100%;
+    height: clamp(4px, 0.6vw, 6px);
+    background-color: white;
+    position: relative;
+    border-bottom-right-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+.delay-statics-items .item .progress .progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: var(--primary-color);
+    border-bottom-right-radius: 6px;
+    border-top-right-radius: 6px;
+}
+

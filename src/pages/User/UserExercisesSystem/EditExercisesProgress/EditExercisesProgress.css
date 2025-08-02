@@ -1,0 +1,101 @@
+.edit-exercisesP-progress{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(0, 0, 0,0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    overflow-y: auto;
+}
+.edit-exercisesP-progress .close-btn{
+    position: absolute;
+    top: clamp(27px,3.2px,32px);
+    right:  clamp(27px,3.2px,32px);
+    display: flex;
+    align-items: center;
+    content: center;
+    font-size: clamp(27px,3.2px,32px);
+    color: var(--white-color);
+    transition: 0.5s;
+}
+.edit-exercisesP-progress .close-btn:hover{
+    color: var(--primary-color);
+  }
+ .edit-exercisesP-progress-box{
+    width: 90%;
+    max-width: 600px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    background-color: var(--white-color);
+  }
+  .edit-exercisesP-progress-box .header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }.edit-exercisesP-progress-box .header h3{
+    font-size: 18px;
+    text-transform: capitalize;
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+  .edit-exercisesP-progress-box .header .header-btn{
+    font-size: 18px;
+    color: var(--grey-color);
+    transition: 0.3s;
+  }
+  .edit-exercisesP-progress-box .header .header-btn:hover{
+    color: var(--primary-color);
+  }
+  .edit-exercisesP-progress-form{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+  }
+  .edit-exercisesP-progress-form .field{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .edit-exercisesP-progress-form .whole-space{
+   grid-column: span 2;
+  }
+  .edit-exercisesP-progress-form .field label{
+    font-size: 15px;
+    text-transform: capitalize;
+    color: var(--grey-color);
+  }
+  .edit-exercisesP-progress-form .field input{
+    width: 100%;
+    height: 50px;
+    padding: 12px;
+    border: 1px solid #ddd;
+  }
+  .edit-exercisesP-progress-form .field input.error{
+   border: 1px solid red;
+  }
+  .edit-exercisesP-progress-form .field .error{
+    font-size: 15px;
+    text-transform: capitalize;
+    color: red;
+  }
+  .edit-exercisesP-progress-form .btn{
+    width: 100%;
+    height: 50px;
+  }
+  @media (max-width:500px) {
+    .edit-exercisesP-progress-form{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        gap: 12px;
+      }
+      .edit-exercisesP-progress-form .whole-space{
+        grid-column: span 1;
+       }
+  }

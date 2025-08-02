@@ -1,0 +1,84 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+.nutrition-system{
+    padding: clamp(37.5px,5vw,50px);
+}
+.nutrition-system-container{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+.nutrition-system-content{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(27px,3.6vw,36px);
+}
+.nutrition-system-content .content-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nutrition-system-content .content-header .btn{
+    padding: 12px 36px;
+    border-radius: 24px;
+    font-size: 16px;
+    border: 1px solid var(--primary-color);
+    text-transform: capitalize;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    transition: 0.3s;
+}
+.nutrition-system-content .content-header .btn:hover{
+    background-color: transparent;
+    color: var(--primary-color);
+ }
+ .nutrition-system-details{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+ }
+
+ .nutrition-system-details .detail{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+ }
+ .nutrition-system-details .detail h1{
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+ }
+ .nutrition-system-details .detail p{
+    margin-left: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--grey-color);
+ }
+ .nutrition-system-details .table{
+    width: 100%;
+    padding: 24px 0;
+    overflow: auto;
+ }.nutrition-system-details .table::-webkit-scrollbar{
+    display: none;
+ }
+ .nutrition-system-details table{
+    width: 80%;
+    min-width: 700px;
+
+ }
+ .nutrition-system-details table th,
+ .nutrition-system-details table td
+ {
+    text-transform: capitalize;
+   text-align: left;
+   padding: 12px 16px;
+   vertical-align: top;
+   border: 1px solid var(--grey-color);
+ }

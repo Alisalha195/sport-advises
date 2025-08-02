@@ -1,0 +1,114 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.nutrition {
+    padding: clamp(37.5px, 5vw, 50px) 0;
+}
+
+.nutrition-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.nutrition-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(24px, 3.2vw, 32px);
+}
+
+.nutrition-wrapper {
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap: 36px;
+}
+
+.nutrition-resource {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 8px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.food {
+    width: 100%;
+    height: clamp(225px, 30vw, 300px);
+    position: relative;
+}
+
+.food .food-image {
+    width: 100%;
+    height: 100%;
+}
+
+.food-details {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 10px;
+    padding: 12px;
+    opacity: 0;
+    color: var(--white-color);
+    background-color: rgb(0, 0, 0, 0.8);
+    transition: 0.3s ease;
+}
+
+.food-details h1{
+    font-size: clamp(12px,1.6vw,16px);
+    text-transform: capitalize;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--primary-color);
+}
+.food-details p{
+    font-size: clamp(11px,1.4vw,14px);
+    text-transform: capitalize;
+    opacity: 0.8;
+}
+.food-details hr{
+    width: 100%;
+    height: 1px;
+    background-color: var(--white-color);
+    opacity: 0.8;
+}
+
+.food .food-details.right {
+    right: -100%;
+}
+
+.food .food-details.left {
+    left: -100%;
+}
+
+.food:hover .right {
+    right: 0%;
+    opacity: 1;
+}
+
+.food:hover .left {
+    left: 0%;
+    opacity: 1;
+}
+
+@media (max-width:496px) {
+    .nutrition-resource {
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+@media (max-width:993px) {
+    .nutrition-wrapper {
+        grid-template-columns:repeat(1,1fr);
+    }
+}

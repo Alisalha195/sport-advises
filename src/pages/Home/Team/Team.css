@@ -1,0 +1,108 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.team{
+    padding: clamp(37.5px,5vw,50px) 0;
+}
+
+.team-container{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+ }
+ .team-content{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(24px,3.2vw,32px);
+ }
+.coutch{
+    padding: 12px;
+    background: linear-gradient(transparent,var(--primary-color));
+}
+.coutch-content{
+   position: relative;
+   overflow: hidden;
+}
+.coutch-information{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    padding-bottom: clamp(21px,2.8vw,28px);
+    color: var(--white-color);
+    background: linear-gradient(transparent,var(--blac-color));
+    transition: 0.5s ease;
+}
+.coutch-content:hover .coutch-information{
+    top: 0;
+
+}
+.coutch-image{
+    width: 100%;
+    height: clamp(300px,40vw,400px);
+}
+.coutch-name{
+    text-transform: capitalize;
+    font-size: clamp(20px,2.4vw,24px);
+    font-weight: 500;
+    line-height: 1.3;
+}
+.coutch-experience{
+    text-transform: capitalize;
+    font-size: clamp(11px,1.5vw,15px);
+    font-weight: 400;
+letter-spacing: 2px;
+    opacity: 0.8;
+}
+.coutch .social-icons{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: clamp(12px,1.6vw,16px);
+}
+.coutch .social-icons .icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:clamp(37.5px,5vw,50px);
+    height: clamp(37.5px,5vw,50px);
+    font-size:clamp(21px,2.8vw,28px);;
+    border: 2px solid var(--white-color);
+    color: var(--white-color);
+    transition: 0.5s ease;
+}
+.coutch .social-icons .icon.facebook:hover{
+    color: blue;
+    border-color: blue;
+ }
+ .coutch .social-icons .icon.insta:hover{
+    color: blueviolet;
+    border-color: blueviolet;
+
+ }
+ .coutch .social-icons .icon.whatsApp:hover{
+    color: green;
+    border-color: green;
+
+ }
+.coutch .social-icons .icon:hover{
+    scale: 1.1;
+}
+
+.team .swiper-button-next,
+.team .swiper-button-prev{
+    color: var(--primary-color);
+    padding: 16px;
+}

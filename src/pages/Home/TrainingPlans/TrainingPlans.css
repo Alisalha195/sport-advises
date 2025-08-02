@@ -1,0 +1,55 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #f3f3f3;
+    --grey-color: #5d5d5d;
+}
+
+.training-plans {
+    padding: clamp(37.5px, 5vw, 50px) 0;
+}
+
+.training-plans-container {
+    max-width: 1400px;
+    width: 100%;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.training-plans-content {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(24px, 3.2vw, 32px);
+
+}
+
+
+.plans-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 32px;
+}
+
+
+.view-all-btn {
+    width: clamp(175px, 25vw, 250px);
+    height: clamp(45px, 6vw, 50px);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(12px, 1.6vw, 16px);
+    text-transform: capitalize;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border-radius: 24px;
+    border: 1px solid var(--primary-color);
+    transition: 0.3s ease;
+}
+
+.view-all-btn:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}

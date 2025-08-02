@@ -1,0 +1,112 @@
+.add-meal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0, 0.8);
+    z-index: 1000;
+}
+
+.add-meal-close {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    font-size: 32px;
+    color: var(--white-color);
+}
+
+.add-meal-box {
+    width: 95%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    border-radius: 8px;
+    background-color: var(--white-color);
+}
+
+.add-meal-box .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.add-meal-box .header h2 {
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.add-meal-box .header button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: var(--grey-color);
+    transition: 0.5s ease;
+}
+
+.add-meal-box .header button:hover {
+    color: var(--primary-color);
+}
+
+.add-meal-form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    column-gap: 12px;
+    row-gap: 18px;
+    align-items: center;
+}
+
+.add-meal-form .field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.add-meal-form .field.whole-space{
+   grid-column: span 4;
+}
+
+.add-meal-form .field label {
+    text-transform: capitalize;
+    font-size: 15px;
+    color: var(--grey-color);
+}
+
+.add-meal-form .field .input {
+    width: 100%;
+    height: 50px;
+    padding: 0 12px;
+    color: var(--balck-color);
+    border: 1px solid #ddd;
+}
+.add-meal-form .field .input option{
+    text-transform: capitalize;
+}
+.add-meal-form button {
+    padding: 12px 32px;
+    font-size: 15px;
+    color: var(--white-color);
+    text-transform: capitalize;
+    border: 1px solid var(--primary-color);
+    grid-column: span 4;
+    background-color: var(--primary-color);
+    transition: 0.3s ;
+}
+.add-meal-form button:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+@media (max-width:400px) {
+    
+
+}

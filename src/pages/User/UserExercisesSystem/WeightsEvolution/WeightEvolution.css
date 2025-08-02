@@ -1,0 +1,28 @@
+.scheme-btns-wrapper {
+    overflow: auto;
+ }.scheme-btns-wrapper::-webkit-scrollbar{
+    display: none;
+ }
+.scheme-btns-wrapper .btns{
+    display:flex;
+    align-items: center;
+    gap: clamp(6px,0.8vw,8px);
+    width: 100%;
+    min-width: 500px;
+}
+.scheme-btns-wrapper .btns .btn{
+    padding: clamp(9px,1.2vw,12px) clamp(18px,2.4vw,24px);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    text-transform: capitalize;
+    transition: 0.3s ease;
+ }
+ .scheme-btns-wrapper .btns .btn:hover{
+    background-color: var(--primary-color);
+    color: var(--white-color);
+  }
+  .scheme-btns-wrapper .btns .btn:hover,
+  .scheme-btns-wrapper .btns .btn.active{
+    background-color: var(--primary-color);
+    color: var(--white-color);
+  }

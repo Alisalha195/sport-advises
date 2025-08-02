@@ -1,0 +1,104 @@
+:root {
+    --primary-color: #cc5500;
+    --secondry-color: #ffd700;
+    --danger-color: #ff1900;
+    --success-color: #128505;
+    --white-color: #ffffff;
+    --blac-color: #000000;
+    --light-color: #d6d6d6;
+    --grey-color: #5d5d5d;
+}
+.bodyWeight-statisticts-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: clamp(27px,3.2vw,36px);
+    margin-top: 18px;
+}
+.bodyWeight-statisticts-cards .card{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 24px;
+    box-shadow: 1px 1px 10px rgb(0, 0, 0,0.4);
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.bodyWeight-statisticts-cards .card:hover{
+    scale: 1.05;
+}
+.bodyWeight-statisticts-cards .card .header h1{
+    font-size:clamp(15px,1.8vw,18px);
+    font-weight: 500;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+ text-shadow: 1px 1px 1px rgb(0, 0, 0,0.4);
+}
+.bodyWeight-statisticts-cards .card .header span{
+    padding:8px 10px;
+    font-size: clamp(11px,1.2vw,12px);
+    text-transform: capitalize;
+    color: white;
+    border-radius: 4px;
+}
+.bodyWeight-statisticts-cards .card .header .positive{
+    background-color: var(--success-color);
+}
+.bodyWeight-statisticts-cards .card .header .nigative{
+    background-color: var(--danger-color);
+}
+.bodyWeight-statisticts-cards .card .header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+.bodyWeight-statisticts-cards .card p{
+    font-size:clamp(13px,1.5vw,15px);
+    font-weight: 500;
+    text-transform: capitalize;
+    opacity: 0.7;
+}
+.bodyWeight-chart-wrapper{
+    width: 100%;
+    padding: 0 5px;
+    overflow-x: auto;
+
+}
+.bodyWeight-chart-content{
+    width: 100%;
+    min-width: 700px;
+    height: 300px;
+    margin-block: clamp(37.5px,5vw,50px) clamp(18px,2.4vw,24px);
+    padding: clamp(18px,2.4vw,24px);
+    box-shadow: 1px 1px 10px rgb(0, 0, 0,0.4);
+
+}
+.chart-btns{
+    display: flex;
+    align-items: center;
+    gap: clamp(6px,0.8vw,8px);
+}
+.chart-btns .btn{
+    padding: clamp(7.5px,1vw,10px)  clamp(10.5px,1.4vw,14px);
+    font-size:  clamp(11px,1.5vw,15px);
+    text-transform: capitalize;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    transition: 0.3s;
+}
+.chart-btns .btn:hover,
+.chart-btns .btn.active
+{
+color: var(--white-color);
+background-color: var(--primary-color);
+}
+@media (max-width:768px) {
+    .bodyWeight-statisticts-cards{
+        grid-template-columns: repeat(2,1fr);
+}
+}
+@media (max-width:576px) {
+    .bodyWeight-statisticts-cards{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
